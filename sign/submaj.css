@@ -1,0 +1,39 @@
+.sub-major{
+    width: 500px;
+    height: 300px;
+    background-color: lightblue;   
+
+}
+form{
+    width:250px;
+    margin-left:200px;
+    
+}
+form label{
+    display: flex;
+    margin-top: 10px;
+    margin-right: 10px;
+    font-size:15px;
+    
+}
+h2{
+    text-align: center;
+
+}
+form input{
+    
+    border-radius: 3px;
+    width:100%;
+    border:1px solid gray;
+    padding: 7px;
+}
+input[type="submit"]{
+    width:205px;
+    height:35px;
+    border-radius: 5px;
+    background-color:blue;
+    margin-right: 300px;
+    margin-top: 30px;
+    color:azure;
+
+}

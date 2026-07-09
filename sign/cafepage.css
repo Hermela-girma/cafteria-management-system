@@ -1,0 +1,130 @@
+body{
+    
+    background-image: url("cooking.avif");
+    background-size:cover;
+    
+
+    
+}
+.smily{
+  float: right;
+}
+
+header{
+    height: 80px;
+    background-size: cover ;
+    background-position: center ;
+    width:100%;
+    background-color: Green;
+    line-height: 70px;
+    padding: 0px 100px;
+    margin-left: 5px;
+    margin-right: 5PX;
+    text-transform: capitalize;
+    
+    }
+    .links {
+      list-style: none; 
+      padding: 0; 
+      margin: 0; 
+      
+  
+  }
+  
+  .hello {
+      margin-right: 0px;
+      margin-left: 0px;
+      padding-left:5px;
+      padding-right: 20px;
+      display:flex;
+      gap:80px;
+  }
+  
+ 
+  
+  .links a {
+      text-decoration: none;
+      color:white; 
+      font-weight: bold;
+       
+       
+  }
+  
+  .links a:hover {
+      color: yellow;
+  }
+    
+      
+        p{
+            font-family: Arial;
+            font-size: 15px;
+            font-weight:50;
+            text-align:left;
+            float:left;
+            padding-left: 30px 50px;
+            color: black;
+            font-style:oblique;
+            margin-bottom: 200px;
+            margin-right: 300px;
+            margin-top: 3px;
+            padding-left: 170px;
+            padding-top: 30px;
+            font-weight: bold;
+            
+            
+            }
+            h1{
+                margin-right: 200px;
+                margin-top:50px;
+                margin-left: 400px;
+                font-size: 40px;
+                color: yellow;
+
+            }
+            h2{
+              color:black;
+              font-size: 30px;
+            }
+            button{
+                background-color: yellow;
+                color:black;
+                border-radius: 10px;
+                font-size: larger;
+                font-weight: bold ;
+                margin-top: 200px;
+                margin-left: 50px;
+            }
+            .feauture-section{
+              color: white;
+              padding-right: 800px;
+              padding-bottom: 900px;
+              padding-top:15px;
+              margin-bottom: 700px;
+              margin-right: 70px;
+              margin-top:300px;
+              font-size: medium;
+              color:yellow;
+              font-size: 20px;
+              font-weight:bolder;
+
+              
+        }
+      img{
+        float:center;
+        
+        width: 500px;
+        height: 600px;
+
+      }
+      ol{
+        font-weight: bold;
+        font-size: 25px;
+      }
+      
+      
+            
+
+      
+    
+  
+  

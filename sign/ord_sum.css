@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color:bisque;
+    margin: 0;
+    padding: 0;
+    
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-top: 20px;
+}
+
+
+table {
+    border-collapse: separate; 
+    border-spacing: 10px; 
+    width: 100%; 
+}
+
+th, td {
+    padding: 10px; 
+    border: 1px solid lightblue;
+}
+.btn{
+    margin-top: 500px;
+}

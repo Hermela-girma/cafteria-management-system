@@ -1,0 +1,49 @@
+.body{
+    background-color:azure;
+    font-family: 'Courier New', Courier, monospace;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.register{
+    width: 650px;
+    height: 800px;
+    margin:auto;
+    background-color:lightcyan;
+}
+
+
+
+
+form{
+    width:200px;
+    margin-left:200px;
+    
+}
+form label{
+    display: flex;
+    margin-top: 10px;
+    margin-right: 10px;
+    font-size:15px;
+}
+h2{
+    text-align: center;
+
+}
+form input{
+    background-color:white;
+    border-radius: 3px;
+    width:100%;
+    border:1px solid gray;
+    padding: 7px;
+}
+input[type="submit"]{
+    width:65px;
+    height:35px;
+    border-radius: 5px;
+    background-color:blue;
+    margin-right: 300px;
+    margin-top: 30px;
+    color:azure;
+
+}

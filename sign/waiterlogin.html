@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<head>
+    <title> chef registration</title>
+        <link rel="stylesheet" href="chef.css">
+    </title>
+</head>
+<body>
+    <div class="signup-box">
+        <h2> waiter login </h2>
+    <form action="order.html">
+            
+            <label>Email:</label>
+            <input type="text" id="Email" name="Email">
+             <label>password:</label>
+            <input type="password" id="password" name="password">
+            <input type="button" value="submit">
+            <p>I don't have an account? <a href="waitersignup.html">signup here</a></p>
+    
+    
+    
+    
+        </form>
+    
+    </div>
+    <script>
+        function login() {
+               
+                
+                const email = document.getElementById('Email').value;
+                const password = document.getElementById('password').value;
+    
+                
+                if (email && password) {
+                    
+                    window.location.href = 'order.html';
+                } else {
+                    alert('Please fill out all fields.');
+                }
+            }
+    </script>
+    
+    
+
+
+
+</body>
+</html>

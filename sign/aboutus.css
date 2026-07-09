@@ -1,0 +1,50 @@
+body{
+    background-image: url("black.jpg");
+    background-size: cover;
+}
+p{
+    color:aliceblue;
+    font-size:7px;
+    font-style: italic;
+    font-weight: bold;
+    margin-right: 750px;
+    margin-top: 20px;
+    padding-left: 50px;
+    font-weight: bold;
+    font-size: 28px;
+    
+}
+h2{
+    color: white;
+    font-weight: bold;
+    font-size: 30px;
+
+}
+ul{
+    margin-bottom: 23px;
+    color:yellow;
+    font-weight: bold;
+    font-size: 30px;
+}
+ h1{
+    font-weight: bold;
+    font-size: 40px;
+    color: azure;
+    text-align: center;
+ }
+ .hello{
+    margin-left: 800px;
+    color:azure;
+
+    
+ }
+ .par2{
+    margin-left: 680px;
+    margin-top: 50px;
+    margin-right: 5px;
+    color:green;
+    padding-left: 100px;
+    font-style: italic;
+    margin-bottom: 300px;
+    font-weight: bolder;
+ }
